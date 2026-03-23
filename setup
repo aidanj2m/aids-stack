@@ -1,0 +1,22 @@
+#!/bin/bash
+# aids-stack setup — the brainrot installer
+# no build step, no dependencies, just vibes
+set -e
+
+echo ""
+echo "🧠💀 aids-stack setup 💀🧠"
+echo "=========================="
+echo ""
+echo "aids-stack is installed. no build needed — it's pure brainrot."
+echo ""
+echo "available skills:"
+echo "  /mog                — skibidify your codebase"
+echo "  /unmog              — the redemption arc"
+echo "  /brainrot           — tiktok before tasks"
+echo "  /looksmaxx          — get rated 1-10 in brainrot"
+echo "  /sigma-commit       — commit messages that go hard"
+echo "  /vibe-check         — code review but W / L / cooked fr"
+echo "  /are-we-cooked      — run tests, find out if you're cooked"
+echo ""
+echo "stay sigma. keep mewing. don't be dog water. 🗿"
+echo ""
